@@ -1,6 +1,6 @@
 # Exact phase and entanglement structure of the control qubit in the semiclassical Shor / iterative phase-estimation circuit
 
-**Author:** Batuhan Akbal (Istanbul) · **Date:** 14 December 2026 · **License:** MIT
+**Author:** Batuhan A (Istanbul) · **Date:** 14 December 2026 · **License:** MIT
 
 This note proves and corrects an empirical observation of Paviglianiti, Seclì, Tirrito & Savona
 (*The true cost of factoring: linking magic and number-theoretic complexity in Shor's algorithm*,
