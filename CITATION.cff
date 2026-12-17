@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Exact phase and entanglement structure of the control qubit in the semiclassical Shor / iterative phase-estimation circuit"
+message: "If you use this work, please cite it."
+authors:
+  - family-names: Akbal
+    given-names: Batuhan
+date-released: 2026-12-14
+license: MIT
